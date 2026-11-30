@@ -4,5 +4,6 @@
     "dark": "https://raw.githubusercontent.com/pay-offline-with-upi-powu/pay-offline-with-upi-powu/main/data/images/powu_dark.png",
     "light": "https://raw.githubusercontent.com/pay-offline-with-upi-powu/pay-offline-with-upi-powu/main/data/images/powu_light.png"
   },
-  "url": "https://pay-offline-with-upi-powu.github.io/pay-offline-with-upi-powu/"
+  "url": "https://pay-offline-with-upi-powu.github.io/pay-offline-with-upi-powu/",
+  "color": "#6123ad"
 }
